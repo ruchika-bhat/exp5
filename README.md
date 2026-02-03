@@ -1,7 +1,7 @@
-AIM: STUDY OF DICTIONARY
+# AIM: STUDY OF DICTIONARY
 
 
-ALGORITHM:
+# ALGORITHM:
 # QUES1:
 1.Start
 2.Create a dictionary with product names as keys and prices as values
@@ -42,36 +42,35 @@ ALGORITHM:
 7.Stop
 
 
-THEORY:
+# THEORY:
 A dictionary in Python is a built-in data structure that stores data in the form of key–value pairs, where each key uniquely identifies its corresponding value.
 Dictionaries are written using curly braces {}, with each key and value separated by a colon (:).
 Keys must be unique and immutable, while values can be of any data type and can be repeated.
-
-* Structure of a Dictionary:
+# Structure of a Dictionary:
 A dictionary consists of one or more key–value pairs written inside curly brackets.
 Each key–value pair is separated by a comma, and keys are generally written as strings or numbers.
 Values can be simple data types like integers and strings or complex data types like lists and other dictionaries.
 
-* Working of Dictionary:
+# Working of Dictionary:
 In a dictionary, data is accessed using keys instead of index positions, which makes it more meaningful and easier to understand.
 When a key is provided, Python directly finds the associated value, making data retrieval fast and efficient.
 This feature is very useful when searching specific information from large datasets.
 
-* Mutability of Dictionary:
+# Mutability of Dictionary:
 Dictionaries are mutable, which means their contents can be modified after the dictionary is created.
 New elements can be added, existing values can be updated, and unnecessary key–value pairs can be removed easily.
 This flexibility makes dictionaries suitable for dynamic programs where data keeps changing.
 
-* Dictionaries functions and methods:
+# Dictionaries functions and methods:
 Python provides built-in functions such as len() to find the total number of key–value pairs and type() to check the data type.
 Methods like update() are used to add new elements or modify existing ones, while pop() is used to remove a particular item using its key.
 These functions make dictionary handling simple and efficient.
 
-* Applications of Dictionary:
+# Applications of Dictionary:
 Dictionaries are widely used in real-world applications like student management systems, product price lists, and user authentication systems.
 They help in organizing data properly, performing quick searches, and managing information efficiently in Python programs.
 
-CONCLUSION:
+# CONCLUSION:
 From this experiment, we studied the concept of dictionary in Python and understood how data can be stored using key–value pairs.
 We learned the structure, working, mutability, and basic operations of dictionaries. 
 Dictionaries make data handling easy, fast, and well-organized, which is why they are widely used in real-world Python applications.
